@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Кронштейн крепления датчика</title>
+  <rect width="960" height="720" fill="#f3f4f6"/>
+  <path d="M265 512V224h142v168h288v120z" fill="#1f2623"/>
+  <circle cx="336" cy="298" r="34" fill="#111827"/>
+  <circle cx="596" cy="452" r="34" fill="#111827"/>
+</svg>

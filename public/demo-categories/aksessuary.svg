@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Аксессуары для 3D-печати</title>
+  <desc id="desc">Настольный органайзер и подставка для телефона</desc>
+  <rect width="960" height="720" fill="#F2F0EB"/>
+  <path d="M0 562h960v158H0z" fill="#E6E3DC"/>
+  <ellipse cx="486" cy="572" rx="310" ry="43" fill="#D3D0C8"/>
+  <path d="M203 353h309l-25 195H228z" fill="#343A3B"/>
+  <path d="M203 353h309l-11 60H212z" fill="#575D5D"/>
+  <path d="M238 350v-98h71v98m44 0V219h71v131" fill="none" stroke="#F17840" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M229 437h262" stroke="#6F7573" stroke-width="9"/>
+  <path d="M254 503h207" stroke="#6F7573" stroke-width="9"/>
+  <path d="M645 519h144l39 34H606z" fill="#343A3B"/>
+  <path d="m666 286 111 14-50 214-111-14z" fill="#343A3B"/>
+  <path d="m679 306 77 10-40 174-77-10z" fill="#F17840"/>
+  <circle cx="692" cy="398" r="27" fill="#FFA36D"/>
+  <path d="m657 438 74 9" stroke="#F7D2BB" stroke-width="10" stroke-linecap="round"/>
+  <path d="m617 504 41-21 73 9 44 31" fill="none" stroke="#575D5D" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

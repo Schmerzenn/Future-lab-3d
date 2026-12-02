@@ -1,0 +1,47 @@
+{
+  "name": "schmerzenn-3d-print-shop",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Schmerzenn",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "test": "tsx --test features/cart/cart.utils.test.ts features/orders/order.constants.test.ts features/orders/order.service.test.ts features/custom-order/custom-order.service.test.ts features/custom-order/custom-order.validation.test.ts features/admin/custom-orders/custom-order.service.test.ts features/uploads/bounded-form-data.test.ts features/uploads/private-model.storage.test.ts features/integrations/printmargin.mapper.test.ts features/integrations/printmargin.client.test.ts features/integrations/printmargin.sync.test.ts features/integrations/printmargin.retry.test.ts features/integrations/printlab-status.test.ts features/model-configurator/model-parser.test.ts features/model-configurator/pricing.test.ts features/model-configurator/grid-metrics.test.ts features/catalog/catalog.filters.test.ts",
+    "test:viewer": "node scripts/test-viewer.browser.mjs",
+    "test:home": "node scripts/test-home-stage-e1.browser.mjs",
+    "test:ux": "node scripts/test-ux-refresh.browser.mjs",
+    "test:stage-d": "node scripts/test-stage-d.e2e.mjs",
+    "prisma:validate": "prisma validate",
+    "prisma:generate": "prisma generate",
+    "prisma:format": "prisma format",
+    "prisma:seed": "prisma db seed",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.8.0",
+    "@prisma/client": "^7.8.0",
+    "next": "^15.5.3",
+    "next-auth": "^4.24.14",
+    "pg": "^8.20.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.3",
+    "@types/react": "^18.3.24",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.170.0",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^15.5.3",
+    "playwright-core": "1.56.1",
+    "postcss": "^8.5.6",
+    "prisma": "^7.8.0",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.2"
+  }
+}

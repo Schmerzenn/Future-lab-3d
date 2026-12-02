@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Индивидуальный брелок с именем</title>
+  <rect width="960" height="720" fill="#f3f4f6"/>
+  <rect x="240" y="250" width="480" height="220" rx="70" fill="#111827"/>
+  <circle cx="315" cy="360" r="36" fill="#f3f4f6"/>
+  <text x="400" y="382" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#1f2623">NAME</text>
+</svg>

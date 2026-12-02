@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Пробный кубик материала</title>
+  <rect width="960" height="720" fill="#eef2f7"/>
+  <path d="M480 150 680 260v230L480 600 280 490V260z" fill="#111827"/>
+  <path d="M480 150v230l200-120M480 380 280 260m200 120v220" stroke="#1f2623" stroke-width="22" fill="none"/>
+</svg>

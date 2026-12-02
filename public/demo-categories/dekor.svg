@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Декор для 3D-печати</title>
+  <desc id="desc">Ребристая декоративная ваза и абстрактная панель</desc>
+  <rect width="960" height="720" fill="#F2F0EB"/>
+  <path d="M0 565h960v155H0z" fill="#E6E3DC"/>
+  <ellipse cx="485" cy="579" rx="310" ry="42" fill="#D3D0C8"/>
+  <rect x="170" y="206" width="266" height="261" rx="12" fill="#D8D4CC"/>
+  <rect x="190" y="226" width="226" height="221" rx="4" fill="#F6F4EF"/>
+  <path d="M211 408c40-103 91-116 132-144m-97 151c36-67 83-74 142-151m-91 169c33-41 74-63 91-127" fill="none" stroke="#F17840" stroke-width="12" stroke-linecap="round"/>
+  <path d="M549 263c0-17 24-29 54-29h118c30 0 54 12 54 29-34 34-50 62-50 95 0 29 36 83 36 146 0 43-42 74-99 74s-99-31-99-74c0-63 36-117 36-146 0-33-16-61-50-95z" fill="#F17840"/>
+  <ellipse cx="662" cy="263" rx="113" ry="29" fill="#FFAD79"/>
+  <ellipse cx="662" cy="263" rx="75" ry="14" fill="#3F4140"/>
+  <path d="M592 302c35 94 27 177 6 244m59-252c10 105 13 184 9 281m55-280c-9 96-6 186 5 259" fill="none" stroke="#C55225" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+</svg>

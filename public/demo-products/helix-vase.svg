@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Геометрическая ваза Helix</title>
+  <rect width="960" height="720" fill="#f3f4f6"/>
+  <path d="M366 120h228c-56 126-56 253 0 380H366c56-127 56-254 0-380z" fill="#111827"/>
+  <path d="M381 174c79 42 146 42 198 0M381 270c79 42 146 42 198 0M381 366c79 42 146 42 198 0M381 462c79 42 146 42 198 0" stroke="#1f2623" stroke-width="18" fill="none"/>
+  <rect x="338" y="510" width="284" height="42" rx="21" fill="#1f2623"/>
+</svg>

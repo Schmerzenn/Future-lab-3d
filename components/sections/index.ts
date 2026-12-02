@@ -1,0 +1,13 @@
+export { BenefitsSection } from "./BenefitsSection";
+export { ApplicationsSection } from "./ApplicationsSection";
+export { CapabilitiesSection } from "./CapabilitiesSection";
+export { CategoryHighlightsSection } from "./CategoryHighlightsSection";
+export { ConfiguratorShowcaseSection } from "./ConfiguratorShowcaseSection";
+export { CustomOrderCtaSection } from "./CustomOrderCtaSection";
+export { FeaturedProductsSection } from "./FeaturedProductsSection";
+export { HeroSection } from "./HeroSection";
+export { HomeClosingSection } from "./HomeClosingSection";
+export { HomeFaqSection } from "./HomeFaqSection";
+export { MaterialsStripSection } from "./MaterialsStripSection";
+export { ProcessSection } from "./ProcessSection";
+export { StudioAdvantagesSection } from "./StudioAdvantagesSection";

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Фигурки для 3D-печати</title>
+  <desc id="desc">Геометрическая фигурка робота на круглом основании</desc>
+  <rect width="960" height="720" fill="#F2F0EB"/>
+  <path d="M0 570h960v150H0z" fill="#E6E3DC"/>
+  <ellipse cx="480" cy="586" rx="268" ry="42" fill="#D3D0C8"/>
+  <path d="M286 548c0-26 87-48 194-48s194 22 194 48v36c0 26-87 48-194 48s-194-22-194-48z" fill="#33383B"/>
+  <ellipse cx="480" cy="548" rx="194" ry="48" fill="#565B5C"/>
+  <path d="M395 458h170v83H395z" fill="#363B3D"/>
+  <path d="M397 458h42v83h-42zm124 0h42v83h-42z" fill="#565C5D"/>
+  <path d="M350 313c0-31 25-56 56-56h148c31 0 56 25 56 56v130c0 31-25 56-56 56H406c-31 0-56-25-56-56z" fill="#F17840"/>
+  <path d="M406 257h148c31 0 56 25 56 56v29H350v-29c0-31 25-56 56-56z" fill="#FFA36D"/>
+  <path d="M382 357h196v69c0 19-16 35-35 35H417c-19 0-35-16-35-35z" fill="#252B2D"/>
+  <circle cx="437" cy="394" r="17" fill="#F2F0EB"/>
+  <circle cx="523" cy="394" r="17" fill="#F2F0EB"/>
+  <path d="M454 439h52" stroke="#F2F0EB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M480 204v51" stroke="#353A3D" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="480" cy="190" r="19" fill="#F17840"/>
+  <path d="M350 343h-29c-23 0-42 19-42 42v72m331-114h29c23 0 42 19 42 42v72" fill="none" stroke="#363B3D" stroke-width="29" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Органайзер для кабелей</title>
+  <rect width="960" height="720" fill="#f3f4f6"/>
+  <rect x="230" y="255" width="500" height="210" rx="40" fill="#1f2623"/>
+  <path d="M300 465V305m120 160V305m120 160V305m120 160V305" stroke="#111827" stroke-width="34" stroke-linecap="round"/>
+</svg>

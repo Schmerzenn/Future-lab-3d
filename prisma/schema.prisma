@@ -1,0 +1,233 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  CUSTOMER
+  MANAGER
+  ADMIN
+}
+
+enum OrderStatus {
+  NEW
+  CONFIRMED
+  IN_PRODUCTION
+  READY
+  SHIPPED
+  COMPLETED
+  CANCELLED
+}
+
+enum PaymentMethod {
+  CASH_ON_DELIVERY
+  BANK_TRANSFER
+  AGREEMENT_AFTER_REVIEW
+}
+
+enum PaymentStatus {
+  NOT_REQUIRED
+  PENDING
+  PAID
+  FAILED
+  REFUNDED
+}
+
+enum CustomRequestStatus {
+  NEW
+  REVIEWING
+  CLARIFICATION
+  QUOTED
+  APPROVED
+  IN_PRODUCTION
+  READY
+  COMPLETED
+  CANCELLED
+}
+
+enum CrmSyncStatus {
+  NOT_CONFIGURED
+  PENDING
+  SYNCED
+  FAILED
+}
+
+enum PreliminaryEstimateStatus {
+  UNCONFIRMED
+}
+
+model User {
+  id            String         @id @default(uuid())
+  email         String         @unique
+  image         String?
+  name          String?
+  passwordHash  String
+  phone         String?
+  role          UserRole       @default(CUSTOMER)
+  orders        Order[]
+  customRequests CustomModelRequest[]
+  wishlistItems WishlistItem[]
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+
+  @@index([role])
+}
+
+model Category {
+  id             String    @id @default(uuid())
+  name           String
+  slug           String    @unique
+  description    String?
+  image          String?
+  seoTitle       String?
+  seoDescription String?
+  products       Product[]
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+}
+
+model Product {
+  id               String         @id @default(uuid())
+  title            String
+  slug             String         @unique
+  shortDescription String
+  description      String         @db.Text
+  price            Decimal        @db.Decimal(10, 2)
+  oldPrice         Decimal?       @db.Decimal(10, 2)
+  mainImage        String
+  images           ProductImage[]
+  categoryId       String
+  category         Category       @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  materialOptions  String[]
+  colorOptions     String[]
+  sizeOptions      String[]
+  printTimeHours   Int
+  inStock          Boolean        @default(true)
+  isFeatured       Boolean        @default(false)
+  isPublished      Boolean        @default(true)
+  seoTitle         String?
+  seoDescription   String?
+  orderItems       OrderItem[]
+  wishlistItems    WishlistItem[]
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime       @updatedAt
+
+  @@index([categoryId])
+  @@index([isFeatured])
+  @@index([isPublished])
+}
+
+model ProductImage {
+  id        String   @id @default(uuid())
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  url       String
+  alt       String?
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+
+  @@index([productId])
+}
+
+model Order {
+  id              String               @id @default(uuid())
+  orderNumber     String               @unique
+  userId          String?
+  user            User?                @relation(fields: [userId], references: [id], onDelete: SetNull)
+  customerName    String
+  customerEmail   String
+  customerPhone   String
+  deliveryMethod  String
+  deliveryAddress String?
+  comment         String?
+  status          OrderStatus          @default(NEW)
+  paymentMethod   PaymentMethod        @default(AGREEMENT_AFTER_REVIEW)
+  paymentStatus   PaymentStatus        @default(NOT_REQUIRED)
+  subtotal        Decimal              @db.Decimal(10, 2)
+  deliveryPrice   Decimal              @default(0) @db.Decimal(10, 2)
+  total           Decimal              @db.Decimal(10, 2)
+  crmSyncStatus   CrmSyncStatus        @default(NOT_CONFIGURED)
+  crmExternalId   String?
+  crmSyncError    String?
+  items           OrderItem[]
+  customRequests  CustomModelRequest[]
+  createdAt       DateTime             @default(now())
+  updatedAt       DateTime             @updatedAt
+
+  @@index([userId])
+  @@index([status])
+  @@index([crmSyncStatus])
+  @@index([createdAt])
+}
+
+model OrderItem {
+  id            String   @id @default(uuid())
+  orderId       String
+  order         Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId     String
+  product       Product  @relation(fields: [productId], references: [id], onDelete: Restrict)
+  titleSnapshot String
+  slugSnapshot  String
+  priceSnapshot Decimal  @db.Decimal(10, 2)
+  quantity      Int
+  material      String?
+  color         String?
+  size          String?
+  customOptions Json?
+  createdAt     DateTime @default(now())
+
+  @@index([orderId])
+  @@index([productId])
+}
+
+model WishlistItem {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, productId])
+  @@index([productId])
+}
+
+model CustomModelRequest {
+  id             String              @id @default(uuid())
+  userId         String?
+  user           User?               @relation(fields: [userId], references: [id], onDelete: SetNull)
+  guestClaimTokenHash String?         @unique
+  customerName   String
+  customerEmail  String
+  customerPhone  String
+  fileUrl        String?
+  fileName       String?
+  fileStorageKey String?
+  material       String?
+  color          String?
+  infillPercent  Int?
+  scalePercent   Int?
+  modelUnit      String              @default("mm")
+  quantity       Int                 @default(1)
+  comment        String?
+  status         CustomRequestStatus @default(NEW)
+  estimatedPrice Decimal?            @db.Decimal(10, 2)
+  preliminaryEstimateRub Decimal?    @db.Decimal(10, 2)
+  preliminaryEstimateStatus PreliminaryEstimateStatus?
+  linkedOrderId  String?
+  linkedOrder    Order?              @relation(fields: [linkedOrderId], references: [id], onDelete: SetNull)
+  crmSyncStatus  CrmSyncStatus       @default(NOT_CONFIGURED)
+  crmExternalId  String?
+  crmSyncError   String?
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+
+  @@index([status])
+  @@index([crmSyncStatus])
+  @@index([linkedOrderId])
+  @@index([createdAt])
+  @@index([userId, createdAt])
+}

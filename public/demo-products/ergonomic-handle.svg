@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Макет эргономичной ручки</title>
+  <rect width="960" height="720" fill="#f3f4f6"/>
+  <path d="M238 379c118-151 275-207 484-167 32 142-53 254-252 333-116 9-194-46-232-166z" fill="#111827"/>
+  <path d="M354 404c89-55 185-78 288-70" stroke="#1f2623" stroke-width="36" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Фигурка дракона с подставкой</title>
+  <rect width="960" height="720" fill="#f3f4f6"/>
+  <path d="M164 574h632v54H164z" fill="#1f2623"/>
+  <path d="M305 520c30-162 126-278 266-348 37 74 24 150-39 229 80-18 138 5 174 69-73 20-151 16-234-12-31 39-87 60-167 62z" fill="#111827"/>
+  <circle cx="594" cy="176" r="32" fill="#1f2623"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Настольный держатель для геймпада</title>
+  <rect width="960" height="720" fill="#f3f4f6"/>
+  <path d="M263 535h434l-48 72H311z" fill="#1f2623"/>
+  <path d="M355 168h250c26 0 47 21 47 47v220H308V215c0-26 21-47 47-47z" fill="#111827"/>
+  <path d="M381 254h88v34h-88zm220-3 26 26-26 26-26-26z" fill="#ffffff"/>
+</svg>

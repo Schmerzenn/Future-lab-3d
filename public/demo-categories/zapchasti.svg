@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Запчасти для 3D-печати</title>
+  <desc id="desc">Шестерня и крепёжный уголок на рабочей поверхности</desc>
+  <rect width="960" height="720" fill="#F2F0EB"/>
+  <path d="M0 562h960v158H0z" fill="#E6E3DC"/>
+  <ellipse cx="486" cy="575" rx="320" ry="43" fill="#D3D0C8"/>
+  <path d="m364 258 28-29 48 24 33-10 20-50h41l20 50 33 10 48-24 28 29-24 48 10 33 50 20v41l-50 20-10 33 24 48-28 29-48-24-33 10-20 50h-41l-20-50-33-10-48 24-28-29 24-48-10-33-50-20v-41l50-20 10-33z" fill="#3B4142"/>
+  <path d="m364 258 28-29 48 24 33-10 20-50h41l20 50 33 10 48-24 28 29-24 48 10 33 50 20v32l-50-18-10-33 24-48-28-29-48 24-33-10-20-50h-41l-20 50-33 10-48-24-28 29 24 48-10 33-50 18v-32l50-20 10-33z" fill="#656B69"/>
+  <circle cx="513" cy="380" r="84" fill="#F17840"/>
+  <circle cx="513" cy="380" r="39" fill="#F2F0EB"/>
+  <path d="M168 449h143v92H168z" fill="#F17840"/>
+  <path d="M168 322h83v127h-83z" fill="#F17840"/>
+  <path d="M251 322h34v127h-34zM311 449h25v92h-25z" fill="#C4542B"/>
+  <circle cx="210" cy="360" r="18" fill="#F2F0EB"/>
+  <circle cx="210" cy="497" r="18" fill="#F2F0EB"/>
+  <circle cx="280" cy="497" r="18" fill="#F2F0EB"/>
+</svg>

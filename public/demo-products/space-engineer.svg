@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title">
+  <title id="title">Миниатюра космического инженера</title>
+  <rect width="960" height="720" fill="#eef2f7"/>
+  <circle cx="480" cy="190" r="82" fill="#111827"/>
+  <rect x="370" y="285" width="220" height="250" rx="70" fill="#1f2623"/>
+  <path d="M324 372h312v62H324zM399 548h54v82h-54zm108 0h54v82h-54z" fill="#4b5563"/>
+</svg>
